@@ -56,6 +56,9 @@ Every Code, Every Algorithm, and Every Programming Logic has a part in the story
   <img src="https://skillicons.dev/icons?i=azure" height="40" alt="azure logo"  />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/oracle/oracle-original.svg" width="50" alt="Oracle" />        
   <img width="12" />
+  <img src="https://cdn.simpleicons.org/odoo" height="40" alt="kubernetes logo"  />
+  <img width="12" />
+  
 </div>
 
 
