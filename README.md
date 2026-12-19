@@ -84,7 +84,14 @@ Every Code, Every Algorithm, and Every Programming Logic has a part in the story
 #
 
 ### 👨‍💻 Chafith’s Engineering Journey
-  I’m a Software Engineer building and learning across backend development, enterprise systems, system integration, cloud, and DevOps. I enjoy turning complex requirements into reliable solutions, solving production problems, and exploring better ways to design, integrate, and deliver software.
+
+I’m a **Software Engineer at PT Global Energi Lestari, previously at Pelindo Group**, with hands-on experience in enterprise software development, backend engineering, system integration, Cloud Computing, and DevOps.
+
+I’m passionate about transforming complex business requirements into **reliable, scalable, secure, and maintainable software solutions**. My interests extend beyond writing code to system architecture, API design, database optimization, production reliability, and continuous delivery.
+
+I believe great engineering is not just about building software that works — it’s about building technology that **solves meaningful problems, delivers measurable business value, and stands the test of time**.
+
+Always building, learning, experimenting, and improving.
 
 This GitHub is where I build, experiment, learn, and share—one project at a time.
 
