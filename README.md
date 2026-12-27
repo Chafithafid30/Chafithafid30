@@ -56,6 +56,8 @@ Every Code, Every Algorithm, and Every Programming Logic has a part in the story
   <img src="https://skillicons.dev/icons?i=jenkins" height="40" alt="jenkins logo"  />
   <img width="12" />
   <img src="https://skillicons.dev/icons?i=azure" height="40" alt="azure logo"  />
+  <img width="12" />
+  <img src="https://skillicons.dev/icons?i=aws" height="40" alt="azure logo"  />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/oracle/oracle-original.svg" width="50" alt="Oracle" />        
   <img width="12" />
   <img src="https://cdn.simpleicons.org/odoo" height="40" alt="kubernetes logo"  />
@@ -85,7 +87,7 @@ Every Code, Every Algorithm, and Every Programming Logic has a part in the story
 
 ### 👨‍💻 Chafith’s Engineering Journey
 
-I’m a **Software Engineer at PT Global Energi Lestari, previously at Pelindo Group**, with hands-on experience in enterprise software development, backend engineering, system integration, Cloud Computing, and DevOps.
+I’m a **Software Engineer at PT Global Energi Lestari, previously at Pelindo Group**, with hands-on experience in enterprise software development, fullstack engineering, system integration, Cloud Computing, and DevOps.
 
 I’m passionate about transforming complex business requirements into **reliable, scalable, secure, and maintainable software solutions**. My interests extend beyond writing code to system architecture, API design, database optimization, production reliability, and continuous delivery.
 
